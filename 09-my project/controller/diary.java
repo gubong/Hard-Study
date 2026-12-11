@@ -24,7 +24,7 @@ import common.CommonUtil;
 @WebServlet("/diary")
 public class diary extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-       
+ //권구봉 짱짱      
     /**
      * @see HttpServlet#HttpServlet()
      */
